@@ -330,7 +330,7 @@ h1 {
   });
 </script>
     
-    <p>I am a 3rd-year CS undergraduate at Duke University.</p>
+    <p>I am a 3rd-year CS undergraduate at Duke University. I'm currently in MATS 11.0, working with the OpenAI Safety team on pre-training.</p>
 
     <div class="profile-under">
       <p><a href="mailto:alexis.fox@duke.edu">Email</a> / <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&authuser=2&hl=en&user=iVIop8YAAAAJ&authuser=2">Google Scholar</a> / <a href="https://github.com/foxden09">Github</a> / <a href="https://www.linkedin.com/in/alexis-fox7/">Linkedin</a></p>
