@@ -355,9 +355,11 @@ h1 {
 <div style="margin-top: 50px;"></div>
 
 ## Publications
-**Behavior Gradient Fields** \\
+**Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets** \\
 *<u>Alexis Fox</u>, David Alvarez-Melis* \\
-Coming soon :)
+ICLR, 2027
+
+<p class="publinks" markdown="1">[[Paper](https://arxiv.org/abs/2612.29203)]</p>
 
 <div style="margin-top: 40px;"></div>
 
@@ -366,11 +368,15 @@ Coming soon :)
 NeurIPS, 2026 \\
 <span class="highlight-oral">Spotlight</span>
 
+<p class="publinks" markdown="1">[[Paper](https://arxiv.org/abs/2612.04475)]</p>
+
 <div style="margin-top: 40px;"></div>
 
 **PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning** \\
 *<u>Alexis Fox</u>, Junlin Wang, Paul Rosu, Bhuwan Dhingra*  \\
-arXiv preprint, 2026
+NeurIPS CL4FM Workshop, 2026 \\
+<span class="highlight-oral">Oral</span> \\
+ARC Paper Prize Winner ($50k)
 
 <p class="publinks" markdown="1">[[Paper](https://arxiv.org/abs/2607.20064)] [[Code](https://github.com/alexisfox7/PRO-LONG)]
 <a class="stars" href="https://github.com/alexisfox7/PRO-LONG"><img
