@@ -260,6 +260,36 @@ code, pre, kbd, samp, tt {
   vertical-align: baseline;
 }
 
+.arc-prize {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  margin-top: 4px;
+  padding: 4px 9px;
+  border-radius: 4px;
+  background: #e4f1fc;
+  color: #22496a;
+  font-weight: 600;
+  font-size: 0.94em;
+  line-height: 1;
+}
+
+.arc-prize::before {
+  content: "";
+  flex: none;
+  width: 19px;
+  height: 19px;
+  margin: -1.5px 6px -1.5px 0;
+  transform: translateY(1px);
+  background: url('/assets/images/arc-sparkle.svg') center / contain no-repeat;
+}
+
+.arc-prize .amount {
+  margin-left: 5px;
+  color: #446889;
+  font-weight: 450;
+}
+
 /* Ensure consistent typography */
 h1 {
   display: flex;
@@ -330,7 +360,7 @@ h1 {
   });
 </script>
     
-    <p>I am a 3rd-year CS undergraduate at Duke University. I'm currently in MATS 11.0, working with the OpenAI Safety team on pre-training.</p>
+    <p>I am a 3rd-year CS undergraduate at Duke University. I'm currently in MATS 11.0, working with the OpenAI Safety team on safe data distillation.</p>
 
     <div class="profile-under">
       <p><a href="mailto:alexis.fox@duke.edu">Email</a> / <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&authuser=2&hl=en&user=iVIop8YAAAAJ&authuser=2">Google Scholar</a> / <a href="https://github.com/foxden09">Github</a> / <a href="https://www.linkedin.com/in/alexis-fox7/">Linkedin</a></p>
@@ -375,8 +405,8 @@ NeurIPS, 2026 \\
 **PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning** \\
 *<u>Alexis Fox</u>, Junlin Wang, Paul Rosu, Bhuwan Dhingra*  \\
 NeurIPS CL4FM Workshop, 2026 \\
-<span class="highlight-oral">Oral</span> \\
-ARC Paper Prize Winner ($50k)
+<span class="highlight-oral">Oral</span>
+<span class="arc-prize">ARC Paper Prize Winner <span class="amount">$50k</span></span>
 
 <p class="publinks" markdown="1">[[Paper](https://arxiv.org/abs/2607.20064)] [[Code](https://github.com/alexisfox7/PRO-LONG)]
 <a class="stars" href="https://github.com/alexisfox7/PRO-LONG"><img
