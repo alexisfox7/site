@@ -398,7 +398,7 @@ ICLR, 2027
 NeurIPS, 2026 \\
 <span class="highlight-oral">Spotlight</span>
 
-<p class="publinks" markdown="1">[[Paper](https://arxiv.org/abs/2612.04475)]</p>
+<p class="publinks" markdown="1">[[Paper](https://arxiv.org/abs/2612.04475)] [[Code](https://github.com/alexisfox7/GoodModelGeometry)]</p>
 
 <div style="margin-top: 40px;"></div>
 
